@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GMR Conventions | Function Hall, Pathapatnam</title>
+<meta name="description" content="GMR Conventions – wedding & function hall with AC rooms, catering and 360° tour at Pathapatnam, near petrol bunk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-box"><span class="loader-gmr">GMR</span><span class="loader-sub">Conventions</span><div class="loader-bar"><i></i></div></div>
+</div>
+
+<canvas id="ambience" aria-hidden="true"></canvas>
+<div class="scroll-progress" id="progress"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="topbar">
+    <span>📍 Pathapatnam, near Petrol Bunk</span>
+    <span>📞 <a href="tel:+910000000000" data-phone>+91 00000 00000</a></span>
+  </div>
+  <nav class="nav">
+    <a href="#home" class="logo"><b>GMR</b><small>Conventions</small></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#tour">360° View</a></li>
+      <li><a href="#food">Food</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#booking" class="btn btn-gold small">Book Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="script reveal">Welcome to</p>
+    <h1 class="reveal d1">GMR <span>Conventions</span></h1>
+    <p class="hero-tag reveal d2">Where every celebration becomes a royal memory</p>
+    <p class="hero-sub reveal d3">Weddings • Receptions • Engagements • Birthdays • Corporate Events</p>
+    <div class="hero-btns reveal d4">
+      <a href="#booking" class="btn btn-gold">Check Date &amp; Book</a>
+      <a href="#tour" class="btn btn-ghost">Take 360° Tour</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><i></i></a>
+</section>
+
+<!-- QUICK AVAILABILITY STRIP -->
+<section class="strip reveal">
+  <form id="quickForm" class="strip-form">
+    <label>Event Date<input type="date" id="qDate" required></label>
+    <label>Event Type
+      <select id="qType"><option>Wedding</option><option>Reception</option><option>Engagement</option><option>Birthday</option><option>Corporate</option><option>Other</option></select>
+    </label>
+    <label>Guests<input type="number" id="qGuests" min="10" max="1500" value="300"></label>
+    <button class="btn btn-gold" type="submit">Check Availability</button>
+  </form>
+  <p class="strip-msg" id="qMsg"></p>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap two">
+    <div class="about-img reveal-left">
+      <img src="images/entrance.svg" alt="GMR Conventions entrance">
+      <div class="badge-float"><b>10+</b><span>Years of<br>Celebrations</span></div>
+    </div>
+    <div class="reveal-right">
+      <p class="script">Our Story</p>
+      <h2 class="title">A Grand Venue for <em>Every Happy Moment</em></h2>
+      <p>GMR Conventions is a spacious, fully air-conditioned function hall in Pathapatnam, right beside the petrol bunk and easy to reach from the main road. With a beautifully decorated stage, a large dining hall, guest rooms and ample parking, we take care of everything so you can enjoy your day.</p>
+      <ul class="ticks">
+        <li>Seating for up to 600 guests</li>
+        <li>Separate dining hall for 300 at a time</li>
+        <li>6 AC rooms for family &amp; guests</li>
+        <li>Free parking for 100+ vehicles</li>
+        <li>24×7 power backup (generator)</li>
+        <li>Decoration, catering &amp; photography tie-ups</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div class="stat"><b data-count="600">0</b><span>Guest Capacity</span></div>
+    <div class="stat"><b data-count="6">0</b><span>AC Rooms</span></div>
+    <div class="stat"><b data-count="500">0</b><span>Events Hosted</span></div>
+    <div class="stat"><b data-count="100">0</b><span>Parking Spots</span></div>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section class="section dark" id="facilities">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">What We Offer</p><h2 class="title">Facilities</h2></div>
+    <div class="grid4">
+      <div class="fac reveal"><span>❄️</span><h3>Full AC Hall</h3><p>Cool, comfortable air-conditioning throughout.</p></div>
+      <div class="fac reveal d1"><span>🍽️</span><h3>Dining Hall</h3><p>Buffet &amp; table service for 300 at a time.</p></div>
+      <div class="fac reveal d2"><span>🛏️</span><h3>Guest Rooms</h3><p>Clean AC rooms with attached bathrooms.</p></div>
+      <div class="fac reveal d3"><span>🚗</span><h3>Big Parking</h3><p>Safe, covered and open parking area.</p></div>
+      <div class="fac reveal"><span>🔌</span><h3>Power Backup</h3><p>Generator so the party never stops.</p></div>
+      <div class="fac reveal d1"><span>🎶</span><h3>Sound &amp; Lights</h3><p>Quality sound system and stage lighting.</p></div>
+      <div class="fac reveal d2"><span>🌸</span><h3>Decoration</h3><p>Flower, theme &amp; mandapam decoration.</p></div>
+      <div class="fac reveal d3"><span>🛡️</span><h3>Security &amp; CCTV</h3><p>Round-the-clock safety for your guests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="section" id="rooms">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Stay With Us</p><h2 class="title">Our Rooms</h2>
+      <p class="muted">Comfortable rooms for the bride &amp; groom side, relatives and out-of-town guests.</p></div>
+    <div class="room-grid">
+      <article class="room reveal" data-room="Deluxe AC Room" data-price="1500">
+        <div class="room-img"><img src="images/room-deluxe.svg" alt="Deluxe AC Room"><span class="tag">Most Booked</span></div>
+        <div class="room-body">
+          <h3>Deluxe AC Room</h3>
+          <p class="amen"><span>1 Double Bed</span><span>AC</span><span>TV</span><span>Hot Water</span><span>Wi-Fi</span></p>
+          <p class="price"><b>₹1,500</b> / night <small>(sample price)</small></p>
+          <p class="cap">👥 Up to 3 guests · 6 rooms total</p>
+          <div class="room-btns"><button class="btn btn-ghost small view-img">View Photo</button><button class="btn btn-gold small book-room">Book Room</button></div>
+        </div>
+      </article>
+      <article class="room reveal d1" data-room="Family Suite" data-price="2500">
+        <div class="room-img"><img src="images/room-family.svg" alt="Family Suite"><span class="tag">Family</span></div>
+        <div class="room-body">
+          <h3>Family Suite</h3>
+          <p class="amen"><span>2 Beds</span><span>AC</span><span>TV</span><span>Sofa</span><span>Wi-Fi</span></p>
+          <p class="price"><b>₹2,500</b> / night <small>(sample price)</small></p>
+          <p class="cap">👥 Up to 5 guests</p>
+          <div class="room-btns"><button class="btn btn-ghost small view-img">View Photo</button><button class="btn btn-gold small book-room">Book Room</button></div>
+        </div>
+      </article>
+      <article class="room reveal d2" data-room="Bridal Suite" data-price="3500">
+        <div class="room-img"><img src="images/room-bridal.svg" alt="Bridal Suite"><span class="tag">Premium</span></div>
+        <div class="room-body">
+          <h3>Bridal Suite</h3>
+          <p class="amen"><span>King Bed</span><span>AC</span><span>Dressing Area</span><span>Wi-Fi</span></p>
+          <p class="price"><b>₹3,500</b> / night <small>(sample price)</small></p>
+          <p class="cap">👥 For the bride/groom &amp; party</p>
+          <div class="room-btns"><button class="btn btn-ghost small view-img">View Photo</button><button class="btn btn-gold small book-room">Book Room</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section dark" id="gallery">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">A Peek Inside</p><h2 class="title">Gallery</h2></div>
+    <div class="filters reveal">
+      <button class="chip active" data-f="all">All</button><button class="chip" data-f="hall">Hall</button><button class="chip" data-f="entrance">Entrance</button><button class="chip" data-f="rooms">Rooms</button><button class="chip" data-f="dining">Dining</button>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <figure data-c="entrance" class="wide"><img src="images/entrance.svg" alt="Entrance"><figcaption>Main Entrance</figcaption></figure>
+      <figure data-c="hall"><img src="images/hall-main.svg" alt="Main Hall"><figcaption>Main Hall</figcaption></figure>
+      <figure data-c="hall"><img src="images/stage.svg" alt="Stage"><figcaption>Wedding Stage</figcaption></figure>
+      <figure data-c="dining" class="wide"><img src="images/dining.svg" alt="Dining Hall"><figcaption>Dining Hall</figcaption></figure>
+      <figure data-c="rooms"><img src="images/room-deluxe.svg" alt="Deluxe Room"><figcaption>Deluxe Room</figcaption></figure>
+      <figure data-c="rooms"><img src="images/room-family.svg" alt="Family Suite"><figcaption>Family Suite</figcaption></figure>
+      <figure data-c="rooms"><img src="images/room-bridal.svg" alt="Bridal Suite"><figcaption>Bridal Suite</figcaption></figure>
+      <figure data-c="hall"><img src="images/hero.svg" alt="Grand Hall"><figcaption>Grand Hall View</figcaption></figure>
+    </div>
+    <p class="muted center note">📸 Replace the files in the <code>images/</code> folder with your real photos (same names) to update the gallery.</p>
+  </div>
+</section>
+
+<!-- 360 TOUR -->
+<section class="section" id="tour">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Look Around</p><h2 class="title">360° Virtual Tour</h2>
+      <p class="muted">Drag with mouse or finger to look around the hall. Scroll / pinch to zoom.</p></div>
+    <div class="tour reveal">
+      <canvas id="pano" width="960" height="540"></canvas>
+      <div class="tour-ui">
+        <button class="chip active" data-view="hall">Main Hall</button>
+        <button class="chip" data-view="stage">Facing Stage</button>
+        <button class="chip" data-view="dining">Dining Side</button>
+        <button class="chip" id="autoBtn">⏯ Auto Rotate</button>
+        <button class="chip" id="fsBtn">⛶ Full Screen</button>
+      </div>
+      <div class="tour-hint">✋ Drag to look around</div>
+    </div>
+    <p class="muted center note">Using your own 360° photo? Save it as <code>images/panorama.jpg</code> (equirectangular) and it loads automatically.</p>
+  </div>
+</section>
+
+<!-- FOOD -->
+<section class="section dark" id="food">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Taste of Celebration</p><h2 class="title">Food &amp; Catering</h2>
+      <p class="muted">Delicious traditional Andhra &amp; Telugu menus prepared fresh by experienced cooks.</p></div>
+    <div class="carousel reveal" id="foodCarousel">
+      <div class="car-track">
+        <div class="car-item"><img src="images/food-biryani.svg" alt="Biryani"><div><h3>Hyderabadi Biryani</h3><p>Veg / Chicken / Mutton dum biryani with raita.</p></div></div>
+        <div class="car-item"><img src="images/food-veg.svg" alt="Veg meals"><div><h3>Andhra Veg Meals</h3><p>Rice, dal, 3 curries, pulusu, pickle, papad &amp; curd.</p></div></div>
+        <div class="car-item"><img src="images/food-curries.svg" alt="Curries"><div><h3>Special Curries</h3><p>Gongura, paneer butter masala, vankaya &amp; more.</p></div></div>
+        <div class="car-item"><img src="images/food-snacks.svg" alt="Snacks"><div><h3>Evening Snacks</h3><p>Mirchi bajji, samosa, pakoda and hot tea / coffee.</p></div></div>
+        <div class="car-item"><img src="images/food-sweets.svg" alt="Sweets"><div><h3>Traditional Sweets</h3><p>Bobbatlu, laddu, gulab jamun, kaja &amp; jilebi.</p></div></div>
+        <div class="car-item"><img src="images/food-dessert.svg" alt="Desserts"><div><h3>Desserts &amp; Ice Cream</h3><p>Double ka meetha, payasam &amp; ice cream counter.</p></div></div>
+      </div>
+      <button class="car-btn prev" aria-label="Previous">‹</button>
+      <button class="car-btn next" aria-label="Next">›</button>
+      <div class="car-dots"></div>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <div class="tabs"><button class="tab active" data-t="veg">Veg Menu</button><button class="tab" data-t="nonveg">Non-Veg Menu</button><button class="tab" data-t="tiffin">Breakfast</button></div>
+      <div class="tab-panel active" id="t-veg">
+        <div class="menu-col"><h4>Starters</h4><ul><li>Paneer Tikka</li><li>Veg Manchuria</li><li>Gobi 65</li><li>Mirchi Bajji</li></ul></div>
+        <div class="menu-col"><h4>Main Course</h4><ul><li>Steamed Rice &amp; Pulao</li><li>Dal &amp; Sambar</li><li>Paneer / Mixed Veg Curry</li><li>Roti / Naan</li></ul></div>
+        <div class="menu-col"><h4>Sweets</h4><ul><li>Gulab Jamun</li><li>Bobbatlu</li><li>Ice Cream</li><li>Payasam</li></ul></div>
+      </div>
+      <div class="tab-panel" id="t-nonveg">
+        <div class="menu-col"><h4>Starters</h4><ul><li>Chicken 65</li><li>Apollo Fish</li><li>Pepper Chicken</li></ul></div>
+        <div class="menu-col"><h4>Main Course</h4><ul><li>Chicken / Mutton Biryani</li><li>Andhra Chicken Curry</li><li>Fish Pulusu</li><li>Raita</li></ul></div>
+        <div class="menu-col"><h4>Sweets</h4><ul><li>Double Ka Meetha</li><li>Gulab Jamun</li><li>Ice Cream</li></ul></div>
+      </div>
+      <div class="tab-panel" id="t-tiffin">
+        <div class="menu-col"><h4>Tiffins</h4><ul><li>Idli, Vada</li><li>Dosa &amp; Upma</li><li>Poori Kurma</li><li>Pongal</li></ul></div>
+        <div class="menu-col"><h4>Drinks</h4><ul><li>Tea / Coffee</li><li>Badam Milk</li><li>Fresh Juices</li></ul></div>
+      </div>
+      <p class="muted center note">Menu &amp; per-plate rate can be customised. Ask for a quote in the enquiry form.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section" id="packages">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Plans &amp; Pricing</p><h2 class="title">Hall Packages</h2>
+      <p class="muted">Sample prices – edit them in <code>js/main.js</code> (CONFIG) to your real rates.</p></div>
+    <div class="grid3">
+      <div class="pack reveal"><h3>Silver</h3><p class="amt">₹40,000</p><ul><li>Hall (8 hours)</li><li>Basic stage &amp; lights</li><li>Power backup</li><li>Parking</li></ul><a href="#booking" class="btn btn-ghost" data-pack="Silver">Choose</a></div>
+      <div class="pack featured reveal d1"><span class="ribbon">Popular</span><h3>Gold</h3><p class="amt">₹75,000</p><ul><li>Hall + Dining (12 hours)</li><li>Flower stage decoration</li><li>2 AC rooms free</li><li>Sound system</li></ul><a href="#booking" class="btn btn-gold" data-pack="Gold">Choose</a></div>
+      <div class="pack reveal d2"><h3>Platinum</h3><p class="amt">₹1,20,000</p><ul><li>Full venue (24 hours)</li><li>Premium theme decoration</li><li>All 6 rooms free</li><li>Welcome &amp; valet help</li></ul><a href="#booking" class="btn btn-ghost" data-pack="Platinum">Choose</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVAILABILITY CALENDAR -->
+<section class="section dark" id="calendar">
+  <div class="wrap two center-v">
+    <div class="reveal-left">
+      <p class="script">Plan Ahead</p>
+      <h2 class="title">Availability Calendar</h2>
+      <p>Green dates are free, red dates are already booked. Click a free date to start your booking.</p>
+      <ul class="legend"><li><i class="free"></i> Available</li><li><i class="booked"></i> Booked</li><li><i class="muhurtham"></i> Auspicious (Muhurtham)</li></ul>
+    </div>
+    <div class="cal reveal-right" id="cal"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Happy Families</p><h2 class="title">What Guests Say</h2></div>
+    <div class="testi reveal" id="testi">
+      <blockquote class="show">“Beautiful hall and very cooperative staff. Our daughter's wedding went perfectly!” <cite>— Sample Review, Wedding</cite></blockquote>
+      <blockquote>“Rooms were clean and the food was delicious. Easy to find near the petrol bunk.” <cite>— Sample Review, Reception</cite></blockquote>
+      <blockquote>“Great value and lots of parking space. Highly recommended in Pathapatnam.” <cite>— Sample Review, Engagement</cite></blockquote>
+      <div class="dots"></div>
+    </div>
+    <p class="muted center note">These are sample reviews – replace with real feedback from your customers.</p>
+  </div>
+</section>
+
+<!-- BOOKING / ENQUIRY -->
+<section class="section booking" id="booking">
+  <div class="wrap">
+    <div class="head reveal"><p class="script">Reserve Your Day</p><h2 class="title">Book or Enquire</h2></div>
+    <div class="form-card reveal">
+      <div class="tabs"><button class="tab active" data-ft="book">📅 Booking Request</button><button class="tab" data-ft="enq">💬 Quick Enquiry</button></div>
+
+      <form id="bookForm" class="form show" novalidate>
+        <div class="row">
+          <label>Your Name*<input name="name" required placeholder="Full name"></label>
+          <label>Mobile Number*<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number"></label>
+        </div>
+        <div class="row">
+          <label>Event Type*
+            <select name="type" id="bType"><option>Wedding</option><option>Reception</option><option>Engagement</option><option>Birthday</option><option>Corporate</option><option>Other</option></select></label>
+          <label>Event Date*<input type="date" name="date" id="bDate" required></label>
+        </div>
+        <div class="row">
+          <label>Guests<input type="number" name="guests" id="bGuests" min="10" max="1500" value="300"></label>
+          <label>Package
+            <select name="pack" id="bPack"><option>Not decided</option><option>Silver</option><option>Gold</option><option>Platinum</option></select></label>
+        </div>
+        <fieldset>
+          <legend>Add-ons</legend>
+          <label class="check"><input type="checkbox" name="addon" value="Rooms"> AC Rooms <select name="roomtype" id="bRoom"><option>Deluxe AC Room</option><option>Family Suite</option><option>Bridal Suite</option></select> × <input type="number" id="bRoomQty" value="1" min="1" max="6" class="mini"></label>
+          <label class="check"><input type="checkbox" name="addon" value="Catering"> Catering</label>
+          <label class="check"><input type="checkbox" name="addon" value="Decoration"> Decoration</label>
+          <label class="check"><input type="checkbox" name="addon" value="Sound & Lights"> Sound &amp; Lights</label>
+        </fieldset>
+        <label>Message<textarea name="msg" rows="3" placeholder="Any special requirement..."></textarea></label>
+        <div class="estimate" id="estimate">Estimated cost: <b>₹0</b> <small>(approx., final quote after confirmation)</small></div>
+        <div class="form-btns">
+          <button class="btn btn-gold" type="submit">Send via WhatsApp</button>
+          <button class="btn btn-ghost" type="button" id="saveBook">Save Request</button>
+        </div>
+        <p class="form-msg" id="bookMsg"></p>
+      </form>
+
+      <form id="enqForm" class="form" novalidate>
+        <div class="row">
+          <label>Your Name*<input name="name" required></label>
+          <label>Mobile Number*<input name="phone" required inputmode="numeric" maxlength="10"></label>
+        </div>
+        <label>Email (optional)<input type="email" name="email"></label>
+        <label>Your Question*<textarea name="msg" rows="4" required placeholder="Ask about price, dates, food, rooms, parking..."></textarea></label>
+        <div class="form-btns">
+          <button class="btn btn-gold" type="submit">Send via WhatsApp</button>
+          <a class="btn btn-ghost" data-call href="tel:+910000000000">📞 Call Us</a>
+        </div>
+        <p class="form-msg" id="enqMsg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section dark" id="contact">
+  <div class="wrap two">
+    <div class="reveal-left">
+      <p class="script">Find Us</p>
+      <h2 class="title">Visit GMR Conventions</h2>
+      <ul class="contact-list">
+        <li><span>📍</span><div><b>Address</b>GMR Conventions, Pathapatnam,<br>Near Petrol Bunk, Srikakulam District, Andhra Pradesh</div></li>
+        <li><span>📞</span><div><b>Phone</b><a href="tel:+910000000000" data-phone>+91 00000 00000</a></div></li>
+        <li><span>✉️</span><div><b>Email</b><a href="mailto:info@gmrconventions.com">info@gmrconventions.com</a></div></li>
+        <li><span>🕘</span><div><b>Office Hours</b>9:00 AM – 8:00 PM, all days</div></li>
+      </ul>
+      <a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pathapatnam+petrol+bunk">Get Directions</a>
+    </div>
+    <div class="map reveal-right">
+      <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pathapatnam%20petrol%20bunk&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap fgrid">
+    <div><a href="#home" class="logo"><b>GMR</b><small>Conventions</small></a><p>Making your special days unforgettable, with elegant halls, tasty food and warm hospitality.</p></div>
+    <div><h4>Quick Links</h4><a href="#about">About</a><a href="#rooms">Rooms</a><a href="#gallery">Gallery</a><a href="#tour">360° View</a><a href="#food">Food</a></div>
+    <div><h4>Events</h4><span>Weddings</span><span>Receptions</span><span>Engagements</span><span>Birthdays</span><span>Corporate</span></div>
+    <div><h4>Contact</h4><span>Pathapatnam, near Petrol Bunk</span><a href="tel:+910000000000" data-phone>+91 00000 00000</a><a href="mailto:info@gmrconventions.com">info@gmrconventions.com</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> GMR Conventions, Pathapatnam. All rights reserved.</div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox"><button class="lb-close" aria-label="Close">✕</button><button class="lb-nav lb-prev">‹</button><img alt=""><p></p><button class="lb-nav lb-next">›</button></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
